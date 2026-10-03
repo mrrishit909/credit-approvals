@@ -1,0 +1,13 @@
+{
+  "pulled": "2026-10-03",
+  "url": "https://archive.ics.uci.edu/static/public/27/credit+approval.zip",
+  "files_in_zip": [
+    "Index",
+    "credit.lisp",
+    "credit.names",
+    "crx.data",
+    "crx.names"
+  ],
+  "rows": 690,
+  "sha256": "fff49bc186cbddb3ace7371d40d9fbbb3af4f126019c13ff3f562249b1454f4d"
+}
