@@ -1,0 +1,9 @@
+check,value
+applications,690.0
+approved (+),307.0
+refused (-),383.0
+approved (%),44.5
+rows with any missing value,37.0
+missing cells,67.0
+duplicate rows,0.0
+accuracy of 'approve if A9 = t' (%),85.51
